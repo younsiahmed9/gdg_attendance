@@ -1,0 +1,6 @@
+<h1>Welcome {{ user.username }}</h1>
+
+<p>Total Points: {{ user.total_points }}</p>
+<p>Badge: {{ user.badge }}</p>
+
+<a href="{% url 'logout' %}">Logout</a>
